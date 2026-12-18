@@ -1,16 +1,19 @@
-## Hi there 👋
+# Howdy, I'm AnthonySchwartz1982 🧩
 
-<!--
-**AnthonySchwartz1982/AnthonySchwartz1982** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer · native Russian, learning Slovak
 
-Here are some ideas to get you started:
+Good evening! iOS developer — Lithuanian & Arabic
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Beyond code:** Enjoys swimming. Usually outside when the weather cooperates.
+
+**Curious about:** databases, Linux and open source
+
+**Things I build with:** Go, C++ & Python, Rust & Linux, Python & SQL, Python, Ruby, TypeScript
+
+**Fun fact:** I name my servers after Greek gods.
+
+**Who am I:** Game developer · Dart.
+
+---
+
+_Talk is cheap. Show me the code. — Linus Torvalds_
